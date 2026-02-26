@@ -1,0 +1,19 @@
+# Large trajectory file — download from upstream repo instead
+data/traj.pdb
+
+# Scratch/intermediate run directories
+work/*/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Jupyter artefacts
+.ipynb_checkpoints/
+*.ipynb
+
+# PLUMED log files (also in outputs/ explicitly)
+*.log
+
+# Conda environment
+.conda/
